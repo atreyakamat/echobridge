@@ -35,7 +35,7 @@ EchoBridge is a next-generation audio routing and effects application for Window
 
 1. **Clone the repository**
    ```powershell
-   git clone https://github.com/yourusername/echobridge.git
+   git clone https://github.com/atreyakamat/echobridge.git
    cd echobridge
    ```
 
@@ -196,7 +196,7 @@ EchoBridge/
 
 ```powershell
 # Clone repository
-git clone https://github.com/yourusername/echobridge.git
+git clone https://github.com/atreyakamat/echobridge.git
 cd echobridge
 
 # Restore dependencies
@@ -266,7 +266,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For questions, feedback, or support:
 
-- Open an [Issue](https://github.com/yourusername/echobridge/issues)
+- Open an [Issue](https://github.com/atreyakamat/echobridge/issues)
 - Email: your.email@example.com
 
 ---
